@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.3.0",
-    "generatedAt": "2026-12-08T06:11:46.168390660Z",
+    "version": "1.4.0",
+    "generatedAt": "2026-12-08T06:13:07.715801185Z",
     "templateType": "trip_g",
     "propertyId": "7ea4691d-aa78-48ca-85a3-7861897e33a1",
     "homepageId": "01a206cb-04ab-75c2-b885-f82f66607879"
@@ -1372,8 +1372,8 @@
                 "title": "아름다운 바다를 고스란히 느낄 수 있는 이곳에서\n특별한 하루를 만들어보세요.",
                 "images": [
                   {
-                    "id": "01a206cb-367a-7e4a-821b-01102eea8f33",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a206cb-04ab-75c2-b885-f82f66607879/index_closing/1795410299712-gar15cqzze.webp",
+                    "id": "01a25448-c98f-7da6-87b7-ac20269f2ddc",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a206cb-04ab-75c2-b885-f82f66607879/index_closing/1796710385545-vz3fzxjrbq.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
@@ -1395,8 +1395,8 @@
                 "title": "Bichae Pension",
                 "images": [
                   {
-                    "id": "01a206cb-366f-788f-a0e1-23846a2728e0",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a206cb-04ab-75c2-b885-f82f66607879/index_gallery/1795410299736-3n4yyl39kz.webp",
+                    "id": "01a25448-c8f5-7d33-8110-e4d8f2c497cb",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a206cb-04ab-75c2-b885-f82f66607879/index_gallery/1796710385545-1s1sajr0uz.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
@@ -1608,7 +1608,7 @@
                     {
                       "id": "01a206cb-373d-7ed7-8e79-41ceba66c0af",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a206cb-04ab-75c2-b885-f82f66607879/main_about/1795410302145-fvskhcyl2c.webp",
-                      "sortOrder": 7,
+                      "sortOrder": 8,
                       "description": "",
                       "isSelected": true,
                       "blockId": "5a014c01-44b4-4663-a964-e0ac2fc5e028"
@@ -1616,7 +1616,7 @@
                     {
                       "id": "01a25447-89eb-7a05-abdb-e0300a6996e0",
                       "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a206cb-04ab-75c2-b885-f82f66607879/main_about/1796710303698-70wz0mztd5.jpg",
-                      "sortOrder": 8,
+                      "sortOrder": 9,
                       "description": "",
                       "isSelected": true,
                       "blockId": "5a014c01-44b4-4663-a964-e0ac2fc5e028"
